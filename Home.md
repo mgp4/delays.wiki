@@ -17,6 +17,7 @@ Welcome to the delays wiki!
  * https://jessesw.com/Air-Delays/
  * http://www.slideshare.net/HaozheWang/airline-flights-delay-predicton
  * http://e-collection.library.ethz.ch/eserv/eth:5404/eth-5404-01.pdf
+ * http://ddowey.github.io/cs109-Final-Project/#!index.md
 
 * "Concurent" services
  * http://knowdelay.com/how-it-works.html
