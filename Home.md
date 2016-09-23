@@ -14,6 +14,9 @@ Welcome to the delays wiki!
  * https://gallery.cortanaintelligence.com/Experiment/Binary-Classification-Flight-delay-prediction-3
  * http://hortonworks.com/blog/data-science-apacheh-hadoop-predicting-airline-delays/
  * https://github.com/vatsalgit/Flight-Delay-prediction
+ * https://jessesw.com/Air-Delays/
+ * http://www.slideshare.net/HaozheWang/airline-flights-delay-predicton
+ * http://e-collection.library.ethz.ch/eserv/eth:5404/eth-5404-01.pdf
 
 * "Concurent" services
  * http://knowdelay.com/how-it-works.html
